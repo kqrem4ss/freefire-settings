@@ -1,0 +1,156 @@
+Лучшая индивидуальная настройка от Кремчиза
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Fire Sensitivity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: white;
+            font-family: 'Roboto', sans-serif;
+        }
+        .ff-font { font-family: 'Oswald', sans-serif; }
+        
+        .tab-btn {
+            padding: 12px 30px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+            background: #222;
+            color: #888;
+            flex: 1;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(90deg, #ff5e00, #ffaa00);
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 94, 0, 0.4);
+        }
+
+        .setting-row {
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 4px solid #ff5e00;
+        }
+
+        .val-box {
+            color: #ff5e00;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .hidden { display: none; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Заголовок -->
+    <div class="max-w-2xl mx-auto text-center mb-10">
+        <h1 class="ff-font text-4xl md:text-5xl uppercase italic tracking-tighter mb-4">
+            Идеальная <span class="text-orange-500">Оттяжка</span>
+        </h1>
+        <p class="text-gray-400">Лучшие настройки чувствительности для нового патча 2026</p>
+    </div>
+
+    <!-- Переключатель вкладок -->
+    <div class="max-w-md mx-auto flex gap-4 mb-8 bg-[#1a1a1a] p-2 rounded-xl">
+        <button id="btn-android" class="tab-btn active" onclick="showTab('android')">ANDROID</button>
+        <button id="btn-ios" class="tab-btn" onclick="showTab('ios')">iOS (iPhone)</button>
+    </div>
+
+    <!-- Контент -->
+    <div class="max-w-2xl mx-auto">
+        
+        <!-- Вкладка ANDROID -->
+        <div id="content-android">
+            <h2 class="ff-font text-xl mb-4 text-gray-300 uppercase">Настройки Android</h2>
+            <div class="setting-row"><span>Обзор (General)</span> <span class="val-box">171</span></div>
+            <div class="setting-row"><span>Коллиматор (Red Dot)</span> <span class="val-box">34</span></div>
+            <div class="setting-row"><span>2X Прицел</span> <span class="val-box">140</span></div>
+            <div class="setting-row"><span>4X Прицел</span> <span class="val-box">86</span></div>
+            <div class="setting-row"><span>Снайперский прицел</span> <span class="val-box">173</span></div>
+            <div class="setting-row"><span>Свободный обзор</span> <span class="val-box">115</span></div>
+
+            
+            <div class="mt-6 p-4 bg-orange-900/20 border border-orange-500/30 rounded-xl">
+                <p class="text-sm text-orange-400 font-bold mb-1 italic uppercase">Дополнительно:</p>
+                <div class="flex justify-between text-sm">
+                    <span>Кнопка огня: <b class="text-white">43-45%</b></span>
+                    <span>DPI: <b class="text-white">505</b></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Вкладка iOS -->
+        <div id="content-ios" class="hidden">
+            <h2 class="ff-font text-xl mb-4 text-gray-300 uppercase">Настройки iOS</h2>
+            <div class="setting-row"><span>Обзор (General)</span> <span class="val-box">97</span></div>
+            <div class="setting-row"><span>Коллиматор (Red Dot)</span> <span class="val-box">57</span></div>
+            <div class="setting-row"><span>2X Прицел</span> <span class="val-box">33</span></div>
+            <div class="setting-row"><span>4X Прицел</span> <span class="val-box">83</span></div>
+            <div class="setting-row"><span>Снайперский прицел</span> <span class="val-box">0</span></div>
+            <div class="setting-row"><span>Свободный обзор</span> <span class="val-box">63</span></div>
+
+
+            <div class="mt-6 p-4 bg-blue-900/20 border border-blue-500/30 rounded-xl">
+                <p class="text-sm text-blue-400 font-bold mb-1 italic uppercase">Дополнительно:</p>
+                <div class="flex justify-between text-sm">
+                    <span>Кнопка огня: <b class="text-white">40-42%</b></span>
+                    <span>Курсор: <b class="text-white">89 (Индивид.)</b></span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Футер -->
+    <footer class="mt-16 text-center text-gray-600 text-xs uppercase tracking-widest">
+       © Free Fire Sensitivity Settings 2026
+       Этот сайт неофициальный от игры Free Fire и не несет никакой ответственности
+    </footer>
+
+    <!-- Простой скрипт переключения -->
+    <script>
+        function showTab(platform) {
+            // Элементы контента
+            const androidContent = document.getElementById('content-android');
+            const iosContent = document.getElementById('content-ios');
+            
+            // Кнопки
+            const btnAndroid = document.getElementById('btn-android');
+            const btnIos = document.getElementById('btn-ios');
+
+            if (platform === 'android') {
+                // Показываем Андроид, скрываем iOS
+                androidContent.classList.remove('hidden');
+                iosContent.classList.add('hidden');
+                
+                // Меняем стиль кнопок
+                btnAndroid.classList.add('active');
+                btnIos.classList.remove('active');
+            } else {
+                // Показываем iOS, скрываем Андроид
+                iosContent.classList.remove('hidden');
+                androidContent.classList.add('hidden');
+                
+                // Меняем стиль кнопок
+                btnIos.classList.add('active');
+                btnAndroid.classList.remove('active');
+            }
+        }
+    </script>
+
+</body>
+</html>
